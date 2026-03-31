@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gfx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gfx-ME16.xsd">
+    <displaySettings displayType="replace" securityCode="B" backColor="white" maximumTagUpdateRate="1" focusHighlightColor="white" disableFocusHighlight="true" width="1280" height="800" displayNumber="1" disableInitialInputFocus="false" startupMacro="" shutdownMacro="" useGradientStyle="false" endColor="teal" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse1" height="52" width="64" left="346" top="200" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse3" height="40" width="48" left="354" top="205" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse4" height="40" width="48" left="354" top="205" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse5" height="25" width="32" left="362" top="212" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse2" height="65" width="80" left="338" top="192" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <text name="Text1" height="40" width="300" left="521" top="132" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="#0000C0" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="40" charWidth="17" bold="true" italic="true" underline="false" strikethrough="false" caption="RECEIVING (RM5)"/>
+    <rectangle name="Polygon1" height="132" width="483" left="102" top="188" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="3" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <rectangle name="Polygon3" height="132" width="483" left="767" top="476" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="3" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <rectangle name="Polygon4" height="132" width="483" left="768" top="188" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="3" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <rectangle name="Polygon5" height="132" width="483" left="98" top="476" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="3" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <multistateIndicator name="MultistateIndicator1" height="52" width="200" left="106" top="264" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID OFF" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#40FF10" borderColor="#008C00" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID ON" color="navy" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_01_Cool.bHmiLiquidFeed}"/>
+        </connections>
+    </multistateIndicator>
+    <numericDisplay name="NumericDisplay1" height="64" width="200" left="106" top="483" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV3_RETURN_AIR_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <multistateIndicator name="MultistateIndicator2" height="52" width="200" left="105" top="552" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID OFF" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#40FF10" borderColor="#008C00" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID ON" color="navy" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_03_Cool.bHmiLiquidFeed}"/>
+        </connections>
+    </multistateIndicator>
+    <numericDisplay name="NumericDisplay2" height="64" width="200" left="110" top="196" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV1_RETURN_AIR_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <multistateIndicator name="MultistateIndicator4" height="52" width="200" left="771" top="552" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID OFF" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#40FF10" borderColor="#008C00" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID ON" color="navy" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_04_Cool.bHmiLiquidFeed}"/>
+        </connections>
+    </multistateIndicator>
+    <numericDisplay name="NumericDisplay4" height="64" width="200" left="771" top="480" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV4_RETURN_AIR_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <multistateIndicator name="MultistateIndicator5" height="52" width="200" left="773" top="264" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID OFF" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="#40FF10" borderColor="#008C00" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="10.5" bold="true" italic="false" underline="false" strikethrough="false" caption="LIQUID ON" color="navy" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_02_Cool.bHmiLiquidFeed}"/>
+        </connections>
+    </multistateIndicator>
+    <numericDisplay name="NumericDisplay5" height="64" width="200" left="773" top="192" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV2_RETURN_AIR_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text2" height="36" width="64" left="14" top="228" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="36" charWidth="14" bold="true" italic="false" underline="false" strikethrough="false" caption="EV-1"/>
+    <text name="Text3" height="36" width="64" left="14" top="531" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="36" charWidth="14" bold="true" italic="false" underline="false" strikethrough="false" caption="EV-3"/>
+    <text name="Text6" height="36" width="64" left="677" top="527" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="36" charWidth="14" bold="true" italic="false" underline="false" strikethrough="false" caption="EV-4"/>
+    <text name="Text7" height="36" width="64" left="679" top="229" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="36" charWidth="14" bold="true" italic="false" underline="false" strikethrough="false" caption="EV-2"/>
+    <momentaryButton name="MomentaryPushButton1" height="65" width="107" left="470" top="192" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="4" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" backColor="yellow" borderColor="red" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="MANUAL Defrost" color="blue" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]Facility_Rm5_EvapFan_01_Defrost.bInitiateManual}"/>
+        </connections>
+    </momentaryButton>
+    <momentaryButton name="MomentaryPushButton2" height="65" width="107" left="470" top="479" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="4" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" backColor="yellow" borderColor="red" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="MANUAL Defrost" color="blue" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]Facility_Rm5_EvapFan_03_Defrost.bInitiateManual}"/>
+        </connections>
+    </momentaryButton>
+    <momentaryButton name="MomentaryPushButton3" height="65" width="107" left="1139" top="192" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="4" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" backColor="yellow" borderColor="red" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="MANUAL Defrost" color="blue" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]Facility_Rm5_EvapFan_02_Defrost.bInitiateManual}"/>
+        </connections>
+    </momentaryButton>
+    <momentaryButton name="MomentaryPushButton4" height="65" width="107" left="1138" top="479" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="4" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" backColor="yellow" borderColor="red" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="MANUAL Defrost" color="blue" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]Facility_Rm5_EvapFan_04_Defrost.bInitiateManual}"/>
+        </connections>
+    </momentaryButton>
+    <numericDisplay name="NumericDisplay7" height="49" width="128" left="310" top="265" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV1_COIL_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text8" height="16" width="42" left="329" top="321" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="16" charWidth="4" bold="true" italic="false" underline="false" strikethrough="false" caption="COIL TEMP"/>
+    <numericDisplay name="NumericDisplay8" height="49" width="128" left="310" top="555" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV3_COIL_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text9" height="16" width="42" left="321" top="611" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="16" charWidth="4" bold="true" italic="false" underline="false" strikethrough="false" caption="COIL TEMP"/>
+    <numericDisplay name="NumericDisplay10" height="49" width="128" left="978" top="265" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV2_COIL_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text11" height="16" width="42" left="995" top="321" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="16" charWidth="4" bold="true" italic="false" underline="false" strikethrough="false" caption="COIL TEMP"/>
+    <numericDisplay name="NumericDisplay11" height="49" width="128" left="974" top="555" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="solid" borderColor="navy" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="8" foreColor="white" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Facility_PLC]AI_RM5_EV4_COIL_TEMP.Val_InpPV}"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text12" height="16" width="42" left="992" top="614" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="blue" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="16" charWidth="4" bold="true" italic="false" underline="false" strikethrough="false" caption="COIL TEMP"/>
+    <ellipse name="Ellipse6" height="52" width="64" left="1019" top="200" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse7" height="40" width="48" left="1027" top="205" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse8" height="40" width="48" left="1027" top="205" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse9" height="25" width="32" left="1035" top="212" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse10" height="65" width="80" left="1011" top="192" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse11" height="52" width="64" left="1010" top="491" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse12" height="40" width="48" left="1018" top="496" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse13" height="40" width="48" left="1018" top="496" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse14" height="25" width="32" left="1026" top="503" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse15" height="65" width="80" left="1002" top="483" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse21" height="52" width="64" left="345" top="488" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse22" height="40" width="48" left="353" top="492" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse23" height="40" width="48" left="353" top="492" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse24" height="25" width="32" left="361" top="502" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <ellipse name="Ellipse25" height="65" width="80" left="337" top="482" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="teal" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <group name="Group12" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group11" visible="true" isReferenceObject="false">
+            <group name="Group7" visible="true" isReferenceObject="false">
+                <polygon name="Polygon11" height="25" width="19" left="1050" top="197" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1050 220 1052 206 1053 202 1055 198 1058 197 1065 197 1068 200 1068 206 1063 211 1058 217 1055 221 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand5" height="11" width="9" left="1057" top="201" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1065 201 1065 203 1065 203 1065 203 1065 203 1065 203 1065 203 1063 203 1063 205 1063 205 1063 205 1062 205 1062 205 1062 206 1062 206 1062 206 1062 206 1061 206 1061 206 1061 206 1061 206 1061 207 1059 207 1059 207 1059 207 1059 207 1059 208 1059 208 1059 208 1058 208 1058 208 1058 210 1058 210 1058 210 1058 210 1057 210 1057 211 1057 211 1057 211 1057 211 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group8" visible="true" isReferenceObject="false">
+                <polygon name="Polygon12" height="15" width="33" left="1053" top="222" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1055 222 1073 223 1078 225 1083 226 1085 228 1085 233 1082 236 1073 236 1067 232 1058 229 1053 226 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand6" height="7" width="14" left="1067" top="227" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1080 233 1077 233 1077 233 1077 233 1077 233 1077 233 1077 233 1077 232 1075 232 1075 232 1075 232 1075 231 1075 231 1073 231 1073 231 1073 231 1073 231 1073 230 1073 230 1073 230 1073 230 1072 230 1072 229 1072 229 1072 229 1072 229 1070 229 1070 229 1070 229 1070 228 1070 228 1068 228 1068 228 1068 228 1068 228 1068 227 1067 227 1067 227 1067 227 1067 227 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group9" visible="true" isReferenceObject="false">
+                <polygon name="Polygon13" height="25" width="21" left="1032" top="224" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1048 224 1036 235 1034 238 1032 242 1033 244 1037 248 1042 248 1048 244 1049 237 1051 230 1052 226 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand7" height="12" width="5" left="1041" top="234" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1041 245 1043 244 1043 244 1043 244 1043 244 1043 244 1043 244 1042 243 1043 242 1043 242 1043 242 1042 241 1042 241 1044 240 1044 240 1044 240 1044 240 1043 240 1043 240 1043 240 1043 240 1044 239 1043 238 1043 238 1043 238 1043 238 1044 237 1044 237 1044 237 1043 236 1043 236 1044 235 1044 235 1044 235 1044 235 1043 235 1045 234 1045 234 1045 234 1045 234 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group10" visible="true" isReferenceObject="false">
+                <polygon name="Polygon14" height="13" width="34" left="1014" top="211" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1047 220 1031 213 1026 212 1021 211 1018 212 1014 216 1015 220 1022 222 1030 222 1040 223 1046 223 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand8" height="3" width="17" left="1018" top="218" visible="true" isReferenceObject="false" backStyle="solid" backColor="#3F3F3F" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1018 219 1021 220 1021 220 1021 220 1021 220 1021 220 1021 220 1022 219 1023 220 1023 220 1023 220 1024 219 1024 219 1025 220 1025 220 1025 220 1025 220 1026 219 1026 219 1026 219 1026 219 1027 219 1028 219 1028 219 1028 219 1028 219 1030 219 1030 219 1030 219 1030 218 1030 218 1032 219 1032 219 1032 219 1032 219 1032 218 1034 219 1034 219 1034 219 1034 219 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <arc name="Ellipse31" height="7" width="11" left="1046" top="220" visible="true" isReferenceObject="false" backStyle="solid" backColor="black" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" startAngle="0" endAngle="0"/>
+            <animations>
+                <animateRotation expression="system\blinkfast &amp;{[Facility_PLC]Facility_Rm5_EvapFan_02_Cool.udtHmiVfdFanStatus.bAtSpeed}" rotationMin="0" rotationMax="45" centerOfRotation="middleCenter">
+                    <constantExpressionRange min="0" max="1"/>
+                </animateRotation>
+            </animations>
+        </group>
+    </group>
+    <group name="Group18" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group17" visible="true" isReferenceObject="false">
+            <group name="Group13" visible="true" isReferenceObject="false">
+                <polygon name="Polygon15" height="25" width="19" left="1042" top="488" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1042 511 1044 497 1045 493 1047 489 1050 488 1057 488 1060 491 1060 497 1055 502 1050 508 1047 512 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand9" height="11" width="9" left="1049" top="492" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1057 492 1057 494 1057 494 1057 494 1057 494 1057 494 1057 494 1055 494 1055 496 1055 496 1055 496 1054 496 1054 496 1054 497 1054 497 1054 497 1054 497 1053 497 1053 497 1053 497 1053 497 1053 498 1051 498 1051 498 1051 498 1051 498 1051 499 1051 499 1051 499 1050 499 1050 499 1050 501 1050 501 1050 501 1050 501 1049 501 1049 502 1049 502 1049 502 1049 502 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group14" visible="true" isReferenceObject="false">
+                <polygon name="Polygon16" height="15" width="33" left="1045" top="513" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1047 513 1065 514 1070 516 1075 517 1077 519 1077 524 1074 527 1065 527 1059 523 1050 520 1045 517 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand10" height="7" width="14" left="1059" top="518" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1072 524 1069 524 1069 524 1069 524 1069 524 1069 524 1069 524 1069 523 1067 523 1067 523 1067 523 1067 522 1067 522 1065 522 1065 522 1065 522 1065 522 1065 521 1065 521 1065 521 1065 521 1064 521 1064 520 1064 520 1064 520 1064 520 1062 520 1062 520 1062 520 1062 519 1062 519 1060 519 1060 519 1060 519 1060 519 1060 518 1059 518 1059 518 1059 518 1059 518 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group15" visible="true" isReferenceObject="false">
+                <polygon name="Polygon17" height="25" width="21" left="1024" top="515" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1040 515 1028 526 1026 529 1024 533 1025 535 1029 539 1034 539 1040 535 1041 528 1043 521 1044 517 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand11" height="12" width="5" left="1033" top="525" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1033 536 1035 535 1035 535 1035 535 1035 535 1035 535 1035 535 1034 534 1035 533 1035 533 1035 533 1034 532 1034 532 1036 531 1036 531 1036 531 1036 531 1035 531 1035 531 1035 531 1035 531 1036 530 1035 529 1035 529 1035 529 1035 529 1036 528 1036 528 1036 528 1035 527 1035 527 1036 526 1036 526 1036 526 1036 526 1035 526 1037 525 1037 525 1037 525 1037 525 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group16" visible="true" isReferenceObject="false">
+                <polygon name="Polygon22" height="13" width="34" left="1006" top="502" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="1039 511 1023 504 1018 503 1013 502 1010 503 1006 507 1007 511 1014 513 1022 513 1032 514 1038 514 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand12" height="3" width="17" left="1010" top="509" visible="true" isReferenceObject="false" backStyle="solid" backColor="#3F3F3F" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="1010 510 1013 511 1013 511 1013 511 1013 511 1013 511 1013 511 1014 510 1015 511 1015 511 1015 511 1016 510 1016 510 1017 511 1017 511 1017 511 1017 511 1018 510 1018 510 1018 510 1018 510 1019 510 1020 510 1020 510 1020 510 1020 510 1022 510 1022 510 1022 510 1022 509 1022 509 1024 510 1024 510 1024 510 1024 510 1024 509 1026 510 1026 510 1026 510 1026 510 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <arc name="Ellipse32" height="7" width="11" left="1038" top="511" visible="true" isReferenceObject="false" backStyle="solid" backColor="black" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" startAngle="0" endAngle="0"/>
+            <animations>
+                <animateRotation expression="system\blinkfast &amp;{[Facility_PLC]Facility_Rm5_EvapFan_04_Cool.udtHmiVfdFanStatus.bAtSpeed}" rotationMin="0" rotationMax="45" centerOfRotation="middleCenter">
+                    <constantExpressionRange min="0" max="1"/>
+                </animateRotation>
+            </animations>
+        </group>
+    </group>
+    <group name="Group30" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group29" visible="true" isReferenceObject="false">
+            <group name="Group25" visible="true" isReferenceObject="false">
+                <polygon name="Polygon27" height="25" width="19" left="378" top="487" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="378 510 380 496 381 492 383 488 386 487 393 487 396 490 396 496 391 501 386 507 383 511 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand17" height="11" width="9" left="385" top="491" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="393 491 393 493 393 493 393 493 393 493 393 493 393 493 391 493 391 495 391 495 391 495 390 495 390 495 390 496 390 496 390 496 390 496 389 496 389 496 389 496 389 496 389 497 387 497 387 497 387 497 387 497 387 498 387 498 387 498 386 498 386 498 386 500 386 500 386 500 386 500 385 500 385 501 385 501 385 501 385 501 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group26" visible="true" isReferenceObject="false">
+                <polygon name="Polygon28" height="15" width="33" left="381" top="512" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="383 512 401 513 406 515 411 516 413 518 413 523 410 526 401 526 395 522 386 519 381 516 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand18" height="7" width="14" left="395" top="517" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="408 523 405 523 405 523 405 523 405 523 405 523 405 523 405 522 403 522 403 522 403 522 403 521 403 521 401 521 401 521 401 521 401 521 401 520 401 520 401 520 401 520 400 520 400 519 400 519 400 519 400 519 398 519 398 519 398 519 398 518 398 518 396 518 396 518 396 518 396 518 396 517 395 517 395 517 395 517 395 517 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group27" visible="true" isReferenceObject="false">
+                <polygon name="Polygon29" height="25" width="21" left="360" top="514" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="376 514 364 525 362 528 360 532 361 534 365 538 370 538 376 534 377 527 379 520 380 516 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand19" height="12" width="5" left="369" top="524" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="369 535 371 534 371 534 371 534 371 534 371 534 371 534 370 533 371 532 371 532 371 532 370 531 370 531 372 530 372 530 372 530 372 530 371 530 371 530 371 530 371 530 372 529 371 528 371 528 371 528 371 528 372 527 372 527 372 527 371 526 371 526 372 525 372 525 372 525 372 525 371 525 373 524 373 524 373 524 373 524 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group28" visible="true" isReferenceObject="false">
+                <polygon name="Polygon30" height="13" width="34" left="342" top="501" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="375 510 359 503 354 502 349 501 346 502 342 506 343 510 350 512 358 512 368 513 374 513 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand20" height="3" width="17" left="346" top="508" visible="true" isReferenceObject="false" backStyle="solid" backColor="#3F3F3F" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="346 509 349 510 349 510 349 510 349 510 349 510 349 510 350 509 351 510 351 510 351 510 352 509 352 509 353 510 353 510 353 510 353 510 354 509 354 509 354 509 354 509 355 509 356 509 356 509 356 509 356 509 358 509 358 509 358 509 358 508 358 508 360 509 360 509 360 509 360 509 360 508 362 509 362 509 362 509 362 509 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <arc name="Ellipse34" height="7" width="11" left="374" top="510" visible="true" isReferenceObject="false" backStyle="solid" backColor="black" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" startAngle="0" endAngle="0"/>
+            <animations>
+                <animateRotation expression="system\blinkfast &amp;{[Facility_PLC]Facility_Rm5_EvapFan_03_Cool.udtHmiVfdFanStatus.bAtSpeed}" rotationMin="0" rotationMax="45" centerOfRotation="middleCenter">
+                    <constantExpressionRange min="0" max="1"/>
+                </animateRotation>
+            </animations>
+        </group>
+    </group>
+    <group name="Group6" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group5" visible="true" isReferenceObject="false">
+            <group name="Group1" visible="true" isReferenceObject="false">
+                <polygon name="Polygon2" height="25" width="19" left="378" top="200" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="378 223 380 209 381 205 383 201 386 200 393 200 396 203 396 209 391 214 386 220 383 224 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand1" height="11" width="9" left="385" top="204" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="393 204 393 206 393 206 393 206 393 206 393 206 393 206 391 206 391 208 391 208 391 208 390 208 390 208 390 209 390 209 390 209 390 209 389 209 389 209 389 209 389 209 389 210 387 210 387 210 387 210 387 210 387 211 387 211 387 211 386 211 386 211 386 213 386 213 386 213 386 213 385 213 385 214 385 214 385 214 385 214 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group2" visible="true" isReferenceObject="false">
+                <polygon name="Polygon6" height="15" width="33" left="381" top="225" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="383 225 401 226 406 228 411 229 413 231 413 236 410 239 401 239 395 235 386 232 381 229 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand2" height="7" width="14" left="395" top="230" visible="true" isReferenceObject="false" backStyle="solid" backColor="yellow" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="408 236 405 236 405 236 405 236 405 236 405 236 405 236 405 235 403 235 403 235 403 235 403 234 403 234 401 234 401 234 401 234 401 234 401 233 401 233 401 233 401 233 400 233 400 232 400 232 400 232 400 232 398 232 398 232 398 232 398 231 398 231 396 231 396 231 396 231 396 231 396 230 395 230 395 230 395 230 395 230 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group3" visible="true" isReferenceObject="false">
+                <polygon name="Polygon7" height="25" width="21" left="360" top="227" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="376 227 364 238 362 241 360 245 361 247 365 251 370 251 376 247 377 240 379 233 380 229 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand3" height="12" width="5" left="369" top="237" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="369 248 371 247 371 247 371 247 371 247 371 247 371 247 370 246 371 245 371 245 371 245 370 244 370 244 372 243 372 243 372 243 372 243 371 243 371 243 371 243 371 243 372 242 371 241 371 241 371 241 371 241 372 240 372 240 372 240 371 239 371 239 372 238 372 238 372 238 372 238 371 238 373 237 373 237 373 237 373 237 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <group name="Group4" visible="true" isReferenceObject="false">
+                <polygon name="Polygon8" height="13" width="34" left="342" top="214" visible="true" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" path="375 223 359 216 354 215 349 214 346 215 342 219 343 223 350 225 358 225 368 226 374 226 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <freehand name="Freehand4" height="3" width="17" left="346" top="221" visible="true" isReferenceObject="false" backStyle="solid" backColor="#3F3F3F" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="white" path="346 222 349 223 349 223 349 223 349 223 349 223 349 223 350 222 351 223 351 223 351 223 352 222 352 222 353 223 353 223 353 223 353 223 354 222 354 222 354 222 354 222 355 222 356 222 356 222 356 222 356 222 358 222 358 222 358 222 358 221 358 221 360 222 360 222 360 222 360 222 360 221 362 222 362 222 362 222 362 222 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            </group>
+            <arc name="Ellipse17" height="7" width="11" left="374" top="223" visible="true" isReferenceObject="false" backStyle="solid" backColor="black" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" startAngle="0" endAngle="0"/>
+            <animations>
+                <animateRotation expression="system\blinkfast &amp;{[Facility_PLC]Facility_Rm5_EvapFan_01_Cool.udtHmiVfdFanStatus.bAtSpeed}" rotationMin="0" rotationMax="45" centerOfRotation="middleCenter">
+                    <constantExpressionRange min="0" max="1"/>
+                </animateRotation>
+            </animations>
+        </group>
+    </group>
+    <group name="Group20" visible="true" wallpaper="false" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.Group2">
+        <rectangle name="Polygon9" height="114" width="1280" left="0" top="0" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.Polygon1" backStyle="solid" backColor="white" foreColor="white" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+        <group name="Group19" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.Group1">
+            <gotoButton name="GotoDisplayButton9" height="109" width="110" left="7" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton9" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Temp rm select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Therm-Snowflake-100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton7" height="109" width="110" left="769" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton7" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Trend select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="trend 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton4" height="109" width="110" left="134" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton1" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Defrost rm select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Defrost 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton2" height="109" width="110" left="261" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton2" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Evap rm select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="evap1 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton3" height="109" width="110" left="388" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton3" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Maint rm select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="gears color 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton5" height="109" width="110" left="515" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton5" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Reciving" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Home With Spinach 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton6" height="109" width="110" left="642" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton6" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Overview rm select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Screen Select 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <gotoButton name="GotoDisplayButton11" height="109" width="110" left="1150" top="1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.GotoDisplayButton11" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="4" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="[ALARM]" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="true" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="yellow-alert 100" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <loginButton name="LoginButton1" height="109" width="110" left="923" top="3" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.LoginButton1" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="2" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" domainNameVisible="false" domainNameDisable="false" hideUserNameEntry="false" useVariableDomainName="false" domainName="">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="UNLOCK 100" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </loginButton>
+            <logoutButton name="LogoutButton2" height="109" width="110" left="1041" top="3" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="Banner top.LogoutButton2" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="2" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" showDisplayOnLogout="false" display="" parameterFile="" parameterList="" parameterType="parameterFile">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="LOCK 100" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </logoutButton>
+        </group>
+    </group>
+    <multistateIndicator name="MultistateIndicator3" height="29" width="107" left="470" top="258" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="5" captionOnBorder="false" setLastStateId="6">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="white" borderColor="white" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="WAITING TO&#xA; Defrost" color="#A0A0A4" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="true"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="DefrostING" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="PUMP DOWN" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="HEATER" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="RE-FREEZE" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_01_Defrost.bInitiated}"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator6" height="29" width="107" left="470" top="547" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="5" captionOnBorder="false" setLastStateId="6">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="white" borderColor="white" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="WAITING TO&#xA; Defrost" color="#A0A0A4" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="true"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="DefrostING" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="PUMP DOWN" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="HEATER" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="RE-FREEZE" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_03_Defrost.bInitiated}"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator7" height="29" width="107" left="1139" top="258" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="5" captionOnBorder="false" setLastStateId="6">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="white" borderColor="white" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="WAITING TO&#xA; Defrost" color="#A0A0A4" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="true"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="DefrostING" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="PUMP DOWN" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="HEATER" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="RE-FREEZE" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_02_Defrost.bInitiated}"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator8" height="29" width="107" left="1138" top="547" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="5" captionOnBorder="false" setLastStateId="6">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="white" borderColor="white" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="WAITING TO&#xA; Defrost" color="#A0A0A4" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="true"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="DefrostING" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="PUMP DOWN" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="4" value="4" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="HEATER" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="5" value="5" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="12" bold="false" italic="false" underline="false" strikethrough="false" caption="RE-FREEZE" color="black" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Facility_PLC]Facility_Rm5_EvapFan_04_Defrost.bInitiated}"/>
+        </connections>
+    </multistateIndicator>
+</gfx>

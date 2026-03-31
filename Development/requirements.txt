@@ -1,0 +1,2 @@
+pywinauto>=0.6.8
+sv-ttk>=2.5.5

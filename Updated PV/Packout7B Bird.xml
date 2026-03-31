@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gfx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gfx-ME16.xsd">
+    <displaySettings displayType="onTop" cannotBeReplaced="false" positionX="0" positionY="0" securityCode="*" backColor="#E0E0E0" titleBar="false" maximumTagUpdateRate="1" focusHighlightColor="gray" disableFocusHighlight="true" size="specifySizeInPixels" width="1280" height="800" displayNumber="0" disableInitialInputFocus="false" startupMacro="" shutdownMacro="" useGradientStyle="false" endColor="teal" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <group name="Group7" visible="true" wallpaper="false" isReferenceObject="false">
+        <gotoButton name="GotoDisplayButton3" height="83" width="148" left="1" top="9" visible="true" isReferenceObject="false" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="6" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Screen Select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+        </gotoButton>
+        <gotoButton name="GotoDisplayButton2" height="83" width="148" left="1" top="130" visible="true" isReferenceObject="false" audio="true" backColor="navy" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="6" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout7B BirdCng" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+        </gotoButton>
+    </group>
+    <group name="Group8" visible="true" wallpaper="false" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group8">
+        <group name="Group6" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group6">
+            <rectangle name="pgn_Border" height="798" width="1276" left="0" top="9" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.pgn_Border" backStyle="transparent" backColor="teal" foreColor="#C8D6E4" lineStyle="solid" lineWidth="5" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <rectangle name="pgn_TitleBar1" height="66" width="1280" left="0" top="0" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.pgn_TitleBar1" backStyle="solid" backColor="#C8D6E4" foreColor="#AAAAAA" lineStyle="none" lineWidth="1" patternStyle="none" patternColor="#AAAAAA" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <closeButton name="nav_Close" height="62" width="60" left="1220" top="0" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.nav_Close" audio="false" backColor="#C8D6E4" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="#B9FFB9" borderColor="#AAAAAA" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" closeValue="11" writeOnClose="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Nav_Close" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Facility_PLC]bIgnoreNavClose}"/>
+                </connections>
+            </closeButton>
+            <text name="txt_Hdr_TrndLimits1" height="48" width="773" left="39" top="9" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_TrndLimits1" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="false" alignment="middleLeft" fontFamily="Arial" fontSize="18" charHeight="29" bold="true" italic="false" underline="false" strikethrough="false" caption="/*S:0 {#200.udtConfigure.strName}*/ MOTION SETPOINTS"/>
+            <text name="txt_Hdr_Speed5" height="28" width="178" left="133" top="468" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Speed5" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="28" charWidth="12" bold="false" italic="false" underline="false" strikethrough="false" caption="MOVE DELAY"/>
+            <text name="sd_Label6" height="28" width="42" left="311" top="519" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label6" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="middleRight" fontFamily="Arial" charHeight="28" charWidth="12" bold="false" italic="false" underline="false" strikethrough="false" caption="MS"/>
+            <numericInputEnable name="ni_NumericInput7" height="41" width="179" left="454" top="513" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_NumericInput7" audio="false" backColor="white" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" numericPopup="keypad" rampValue="0" useVariableMinMax="false" takeFocusOnPress="false" minValue="0" maxValue="2000" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="Windows Administrators" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleRight" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                <animations>
+                    <animateVisibility expression="CurrentUserHasCode( E)" expressionTrueState="visible"/>
+                </animations>
+                <connections>
+                    <connection name="Value" expression="{#100.udtCommand.rCmdTime}"/>
+                    <connection name="Minimum" expression="0"/>
+                    <connection name="Maximum" expression="2000"/>
+                </connections>
+            </numericInputEnable>
+            <numericDisplay name="ni_Value7" height="41" width="180" left="455" top="514" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value7" backColor="#FFE0C0" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="13" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="4" fillLeftWith="spaces" fontFamily="Arial" fontSize="26" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{#100.udtCommand.rCmdTime}"/>
+                </connections>
+            </numericDisplay>
+            <rectangle name="Polygon14" height="57" width="581" left="108" top="504" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon14" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <rectangle name="Polygon19" height="57" width="581" left="108" top="448" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon19" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <group name="Group24" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group24">
+                <group name="Group20" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group20">
+                    <text name="txt_Hdr_Speed7" height="33" width="259" left="730" top="311" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Speed7" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="33" charWidth="15" bold="false" italic="false" underline="false" strikethrough="false" caption="DECELERATION"/>
+                    <group name="ni_Cfg_PercentFLATrendMax2" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Cfg_PercentFLATrendMax2">
+                        <text name="sd_Label9" height="28" width="200" left="730" top="400" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label9" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="middleRight" fontFamily="Arial" charHeight="28" charWidth="13" bold="false" italic="false" underline="false" strikethrough="false" caption="STEP/MS/SEC"/>
+                        <group name="ni_7" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_7">
+                            <numericInputEnable name="ni_NumericInput12" height="48" width="179" left="1060" top="382" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_NumericInput12" audio="false" backColor="white" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" numericPopup="keypad" rampValue="0" useVariableMinMax="false" takeFocusOnPress="false" minValue="0" maxValue="500" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="Windows Administrators" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleRight" wordWrap="true" blink="false"/>
+                                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                                <animations>
+                                    <animateVisibility expression="CurrentUserHasCode( E)" expressionTrueState="visible"/>
+                                </animations>
+                                <connections>
+                                    <connection name="Value" expression="{#100.udtMoveProfile_01.iDeceleration_SP}"/>
+                                    <connection name="Minimum" expression="0"/>
+                                    <connection name="Maximum" expression="200"/>
+                                </connections>
+                            </numericInputEnable>
+                            <numericDisplay name="ni_Value12" height="43" width="174" left="1063" top="384" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value12" backColor="#FFE0C0" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="13" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="spaces" fontFamily="Arial" fontSize="26" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                                <connections>
+                                    <connection name="Value" expression="{#100.udtMoveProfile_01.iDeceleration_SP}"/>
+                                </connections>
+                            </numericDisplay>
+                        </group>
+                    </group>
+                </group>
+                <group name="Group21" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group21">
+                    <text name="txt_Hdr_Speed8" height="36" width="248" left="126" top="316" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Speed8" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="36" charWidth="14" bold="false" italic="false" underline="false" strikethrough="false" caption="ACCELERATION"/>
+                    <group name="ni_Cfg_SpeedTrendMax2" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Cfg_SpeedTrendMax2">
+                        <text name="sd_Label10" height="28" width="200" left="182" top="400" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label10" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="middleRight" fontFamily="Arial" charHeight="28" charWidth="13" bold="false" italic="false" underline="false" strikethrough="false" caption="STEP/MS/SEC"/>
+                        <group name="ni_8" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_8">
+                            <numericInputEnable name="ni_NumericInput13" height="48" width="179" left="457" top="382" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_NumericInput13" audio="false" backColor="white" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" numericPopup="keypad" rampValue="0" useVariableMinMax="false" takeFocusOnPress="false" minValue="0" maxValue="90" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="Windows Administrators" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleRight" wordWrap="true" blink="false"/>
+                                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                                <animations>
+                                    <animateVisibility expression="CurrentUserHasCode( E)" expressionTrueState="visible"/>
+                                </animations>
+                                <connections>
+                                    <connection name="Value" expression="{#100.udtMoveProfile_01.iAcceleration_SP}"/>
+                                    <connection name="Minimum" expression="0"/>
+                                    <connection name="Maximum" expression="200"/>
+                                </connections>
+                            </numericInputEnable>
+                            <numericDisplay name="ni_Value13" height="43" width="173" left="456" top="384" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value13" backColor="#FFE0C0" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="13" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="spaces" fontFamily="Arial" fontSize="26" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                                <connections>
+                                    <connection name="Value" expression="{#100.udtMoveProfile_01.iAcceleration_SP}"/>
+                                </connections>
+                            </numericDisplay>
+                        </group>
+                    </group>
+                </group>
+                <group name="Group22" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group22">
+                    <rectangle name="Polygon15" height="75" width="582" left="106" top="363" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon15" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                    <rectangle name="Polygon16" height="75" width="582" left="106" top="290" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon16" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                </group>
+                <group name="Group23" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group23">
+                    <rectangle name="Polygon17" height="75" width="582" left="687" top="363" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon17" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                    <rectangle name="Polygon18" height="75" width="582" left="687" top="290" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon18" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                </group>
+            </group>
+            <group name="Group9" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group9">
+                <group name="Group2" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group2">
+                    <text name="sd_Label" height="28" width="106" left="208" top="237" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="bottomLeft" fontFamily="Arial" charHeight="28" charWidth="8" bold="false" italic="false" underline="false" strikethrough="false" caption="ROTATIONS"/>
+                    <numericInputEnable name="ni_NumericInput2" height="57" width="244" left="393" top="217" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_NumericInput2" audio="false" backColor="white" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="white" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" numericPopup="keypad" rampValue="0" useVariableMinMax="true" takeFocusOnPress="false" minValue="0" maxValue="100000" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="Windows Administrators" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                        <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleRight" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        <animations>
+                            <animateVisibility expression="CurrentUserHasCode( E)" expressionTrueState="visible"/>
+                        </animations>
+                        <connections>
+                            <connection name="Value" expression="{#100.udtConfigure.rRevolutionsRequest}"/>
+                            <connection name="Minimum" expression="0"/>
+                            <connection name="Maximum" expression="10"/>
+                        </connections>
+                    </numericInputEnable>
+                    <numericDisplay name="ni_Value2" height="57" width="243" left="389" top="220" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value2" backColor="white" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="4" fillLeftWith="spaces" fontFamily="Arial" fontSize="30" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <connections>
+                            <connection name="Value" expression="{#100.udtConfigure.rRevolutionsRequest}"/>
+                        </connections>
+                    </numericDisplay>
+                    <text name="txt_Hdr_Current1" height="43" width="237" left="120" top="155" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Current1" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="43" charWidth="14" bold="false" italic="false" underline="false" strikethrough="false" caption="#    ROTATIONS"/>
+                    <group name="Group4" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group4">
+                        <rectangle name="Polygon3" height="75" width="583" left="104" top="208" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon3" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                        <rectangle name="Polygon5" height="74" width="583" left="104" top="135" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon5" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                    </group>
+                </group>
+                <group name="Group5" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group5">
+                    <numericInputEnable name="ni_NumericInput4" height="58" width="244" left="993" top="216" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_NumericInput4" audio="false" backColor="white" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" numericPopup="keypad" rampValue="0" useVariableMinMax="true" takeFocusOnPress="false" minValue="0" maxValue="5" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="Windows Administrators" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                        <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleRight" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        <animations>
+                            <animateVisibility expression="CurrentUserHasCode( E)" expressionTrueState="visible"/>
+                        </animations>
+                        <connections>
+                            <connection name="Value" expression="{#100.udtConfigure.rRevolutionsPerSecond}"/>
+                            <connection name="Minimum" expression="0"/>
+                            <connection name="Maximum" expression="5"/>
+                        </connections>
+                    </numericInputEnable>
+                    <numericDisplay name="ni_Value4" height="58" width="245" left="990" top="220" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value4" backColor="white" backStyle="transparent" borderColor="white" borderStyle="none" borderUsesBackColor="false" borderWidth="2" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="2" numberOfDigits="4" fillLeftWith="spaces" fontFamily="Arial" fontSize="30" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <connections>
+                            <connection name="Value" expression="{#100.udtConfigure.rRevolutionsPerSecond}"/>
+                        </connections>
+                    </numericDisplay>
+                    <text name="txt_Hdr_Current" height="44" width="131" left="708" top="152" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Current" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="44" charWidth="15" bold="false" italic="false" underline="false" strikethrough="false" caption="  SPEED"/>
+                    <text name="sd_Label2" height="31" width="62" left="860" top="227" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label2" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="bottomLeft" fontFamily="Arial" charHeight="31" charWidth="14" bold="false" italic="false" underline="false" strikethrough="false" caption="RPS"/>
+                    <group name="Group3" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group3">
+                        <rectangle name="Polygon6" height="75" width="582" left="686" top="208" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon6" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                        <rectangle name="Polygon7" height="74" width="582" left="686" top="135" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon7" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                    </group>
+                </group>
+            </group>
+            <polyline name="line_DeviceSts2" height="2" width="1159" left="111" top="286" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.line_DeviceSts2" backStyle="solid" backColor="#A7A9AC" foreColor="#A7A9AC" lineStyle="solid" lineWidth="2" patternStyle="none" patternColor="white" path="112 287 282 287 1269 287 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <animations>
+                    <animateColor expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].15}==0" blinkRate="2">
+                        <color value="0" foreBehavior="solid" foreColor1="#F5E11B" foreColor2="#F5E11B" backBehavior="solid" backColor1="#F5E11B" backColor2="#F5E11B" fillColorMode="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight"/>
+                        <color value="1" foreBehavior="solid" foreColor1="#A7A9AC" foreColor2="#A7A9AC" backBehavior="solid" backColor1="#A7A9AC" backColor2="#A7A9AC" fillColorMode="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight"/>
+                    </animateColor>
+                </animations>
+            </polyline>
+            <polyline name="line_DeviceSts3" height="2" width="1159" left="105" top="442" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.line_DeviceSts3" backStyle="solid" backColor="#A7A9AC" foreColor="#A7A9AC" lineStyle="solid" lineWidth="2" patternStyle="none" patternColor="white" path="106 443 276 443 1263 443 " endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <group name="Group10" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group10">
+                <multistateIndicator name="msd_Value22" height="78" width="108" left="881" top="601" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_Value22" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="13" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="2">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                        <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator On" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Indicator" expression="{#200.udtSteperStatus.bConfigured}"/>
+                    </connections>
+                </multistateIndicator>
+                <rectangle name="Polygon2" height="63" width="106" left="881" top="609" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon2" backStyle="transparent" backColor="#C6C6C6" foreColor="gray" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <momentaryButton name="MomentaryPushButton1" height="72" width="387" left="881" top="606" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.MomentaryPushButton1" audio="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="white" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="1" captionOnBorder="false">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="      SEND&#xA;    SETTINGS" color="#2A4191" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="    SENDING&#xA;   SETTINGS" color="#2A4191" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Value" expression="{#100.udtCommand.rCommandBits.10}"/>
+                        <connection name="Indicator" expression="{#200.udtCommand.rCommandBits.10}"/>
+                    </connections>
+                </momentaryButton>
+            </group>
+            <group name="Group12" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group1">
+                <multistateIndicator name="msd_Value2" height="48" width="57" left="898" top="682" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_Value2" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="2" captionOnBorder="false" setLastStateId="3">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="10.5" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="10.5" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                        <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="10.5" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator On" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                        <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Indicator" expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].0}"/>
+                    </connections>
+                </multistateIndicator>
+                <text name="msd_Label1" height="38" width="275" left="985" top="686" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_Label1" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="false" sizeToFit="false" alignment="middleLeft" fontFamily="Arial" fontSize="18" bold="false" italic="false" underline="false" strikethrough="false" caption="    RUNNING CW"/>
+                <rectangle name="Polygon1" height="109" width="1163" left="104" top="678" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon1" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+                <line name="Line4" height="107" width="1" left="105" top="678" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Line4" line="105 678 105 784 " backStyle="solid" lineStyle="solid" lineWidth="1" backColor="#C6C6C6" foreColor="#AAAAAA"/>
+                <line name="Line5" height="107" width="1" left="476" top="680" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Line5" line="476 680 476 786 " backStyle="solid" lineStyle="solid" lineWidth="1" backColor="#C6C6C6" foreColor="#AAAAAA"/>
+                <line name="Line1" height="106" width="1" left="881" top="681" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Line1" line="881 681 881 786 " backStyle="solid" lineStyle="solid" lineWidth="1" backColor="#C6C6C6" foreColor="#AAAAAA"/>
+                <momentaryButton name="StepperStp" height="42" width="297" left="154" top="685" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.StepperStp" audio="true" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="6" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="18" bold="false" italic="false" underline="false" strikethrough="false" caption="STOP FORCE" color="#6A6A6A" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="#6A6A6A" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Value" expression="{#200.udtCommand.rCommandBits.3}"/>
+                    </connections>
+                </momentaryButton>
+                <momentaryButton name="StepperStp1" height="98" width="365" left="495" top="686" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.StepperStp1" audio="true" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="6" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="lime" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="0" captionOnBorder="false">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="18" bold="false" italic="false" underline="false" strikethrough="false" caption="FORCE RUN" color="#6A6A6A" backColor="navy" backStyle="transparent" alignment="bottomCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="bottomCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="FORCED RUN" color="gray" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Breadcrumb_MaintBypass" alignment="topCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Value" expression="{#200.udtCommand.rCommandBits.9}"/>
+                        <connection name="Indicator" expression="{#200.udtCommand.rCommandBits.17}"/>
+                    </connections>
+                </momentaryButton>
+                <multistateIndicator name="msd_Value3" height="47" width="57" left="898" top="739" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_Value3" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="8" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="3">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="11" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="10.5" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                        <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="10.5" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator On" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                        <state stateId="2" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Indicator" expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].1}"/>
+                    </connections>
+                </multistateIndicator>
+                <text name="msd_Label2" height="38" width="275" left="985" top="743" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_Label2" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="false" sizeToFit="false" alignment="middleLeft" fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="    RUNNING CCW"/>
+                <maintainedButton name="MaintainedPushButton2" height="48" width="372" left="105" top="738" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.MaintainedPushButton2" audio="false" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="white" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" nextStateBasedOn="currentState" currentStateId="1" captionOnBorder="false" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+                    <states>
+                        <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="0" value="0" backColor="navy" borderColor="#919191" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="DISABLE " color="gray" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                            <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                        <state stateId="1" value="1" backColor="navy" borderColor="#919191" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                            <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="Motor IS DISABLED" color="#2A4191" backColor="navy" backStyle="transparent" alignment="middleLeft" wordWrap="true" blink="true"/>
+                            <imageSettings imageName="Sts_Disabled" alignment="middleRight" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                        </state>
+                    </states>
+                    <connections>
+                        <connection name="Value" expression="{#200.udtCommand.rCommandBits.3}"/>
+                        <connection name="Indicator" expression="{#200.udtCommand.rCommandBits.3}"/>
+                    </connections>
+                </maintainedButton>
+            </group>
+            <rectangle name="Polygon4" height="57" width="580" left="687" top="504" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon4" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <rectangle name="Polygon8" height="57" width="580" left="687" top="448" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Polygon8" backStyle="transparent" backColor="#C6C6C6" foreColor="#AAAAAA" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="#E0E0E0" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+            <numericDisplay name="ni_Value1" height="41" width="229" left="1019" top="516" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.ni_Value1" backColor="white" backStyle="solid" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="1" foreColor="#2A4191" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="8" fillLeftWith="spaces" fontFamily="Arial" fontSize="26" bold="false" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{#200.udtSteperStatus.rRawPositionTotal}"/>
+                </connections>
+            </numericDisplay>
+            <text name="txt_Hdr_Speed1" height="28" width="229" left="728" top="471" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.txt_Hdr_Speed1" backStyle="transparent" backColor="white" foreColor="#3F3F3F" wordWrap="true" sizeToFit="true" alignment="middleLeft" fontFamily="Arial" charHeight="28" charWidth="11" bold="false" italic="false" underline="false" strikethrough="false" caption="MOTOTR POSITION"/>
+            <group name="Group11" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group11">
+                <gotoButton name="GoToScreenSelect1" height="61" width="98" left="7" top="68" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.GoToScreenSelect1" audio="true" backColor="#E0E0E0" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="white" borderColor="#C6C6C6" patternColor="#E0E0E0" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Screen Select" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="Nav_Home" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </gotoButton>
+                <gotoButton name="GoToTrend1" height="61" width="98" left="7" top="128" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.GoToTrend1" audio="false" backColor="#E0E0E0" backStyle="transparent" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="white" borderColor="#C6C6C6" patternColor="#E0E0E0" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="Nav_Trend" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </gotoButton>
+            </group>
+            <text name="sd_Label1" height="28" width="90" left="733" top="520" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.sd_Label1" backStyle="transparent" backColor="white" foreColor="#2A4191" wordWrap="true" sizeToFit="true" alignment="middleRight" fontFamily="Arial" charHeight="28" charWidth="12" bold="false" italic="false" underline="false" strikethrough="false" caption="STEPS"/>
+        </group>
+        <group name="Group1" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.Group7">
+            <rectangle name="pgn_DeviceSts2" height="62" width="1156" left="112" top="67" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.pgn_DeviceSts2" backStyle="solid" backColor="#3F3F3F" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <animations>
+                    <animateVisibility expression="{#200.udtSteperStatus.bConfigured}" expressionTrueState="visible"/>
+                    <animateColor expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].13}" blinkRate="2">
+                        <color value="0" foreBehavior="solid" foreColor1="#6A6A6A" foreColor2="#6A6A6A" backBehavior="solid" backColor1="#55555A" backColor2="#55555A" fillColorMode="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight"/>
+                        <color value="1" foreBehavior="blink" foreColor1="#F3EA2E" foreColor2="black" backBehavior="solid" backColor1="#212121" backColor2="#212121" fillColorMode="2" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight"/>
+                    </animateColor>
+                </animations>
+            </rectangle>
+            <multistateIndicator name="bsd_Sts_Ready2" height="32" width="40" left="131" top="82" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.bsd_Sts_Ready2" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="13" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="6">
+                <states>
+                    <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator Off" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator Ok" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator On" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                    </state>
+                    <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator NotOk" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="true"/>
+                    </state>
+                    <state stateId="4" value="4" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator NotOk" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                    </state>
+                    <state stateId="5" value="5" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Indicator NotOk" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="true" blink="false"/>
+                    </state>
+                </states>
+                <connections>
+                    <connection name="Indicator" expression="{#200.udtSteperStatus.arrRawBufferedInputs[3].11}"/>
+                </connections>
+            </multistateIndicator>
+            <momentaryButton name="FltRst1" height="62" width="81" left="1193" top="67" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.FltRst1" audio="true" backStyle="solid" borderStyle="none" borderUsesBackColor="false" borderWidth="6" buttonAction="normallyOpen" description="" holdTime="250" highlightColor="gray" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" currentStateId="1" captionOnBorder="false">
+                <states>
+                    <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial Unicode MS" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="0" backColor="#E0E0E0" borderColor="#E0E0E0" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Cmd_Reset_Disa" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="1" backColor="#C6C6C6" borderColor="silver" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="Cmd_Reset" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="true"/>
+                    </state>
+                </states>
+                <connections>
+                    <connection name="Value" expression="{#200.udtCommand.rCommandBits.4}"/>
+                </connections>
+            </momentaryButton>
+            <multistateIndicator name="msd_NotReadyState3" height="64" width="774" left="384" top="67" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_NotReadyState3" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="6">
+                <states>
+                    <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="black" backStyle="transparent" alignment="middleLeft" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="0" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="NO RUN SIGNAL" color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="1" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="RUN SIGNAL ACTIVE" color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="CONTROLLER NOT OK" color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="ACTIVE FAULT " color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="4" value="6" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="20" bold="false" italic="false" underline="false" strikethrough="false" caption="POSITION INVALID / STOP AND &#xA;RECONFIGURE" color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="5" value="7" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="CONFIGURATION ERROR  /  RESET AND SEND &#xA;CONFIGURATION" color="white" backColor="black" backStyle="transparent" alignment="middleCenter" wordWrap="false" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                </states>
+                <connections>
+                    <connection name="Indicator" expression="{#200.udtCommand.rCommandBits.1}"/>
+                </connections>
+            </multistateIndicator>
+            <multistateIndicator name="msd_ValueFaulted3" height="64" width="173" left="208" top="67" visible="true" isReferenceObject="true" linkSize="true" linkConnections="true" linkAnimations="linkWithExpression" linkBaseObject="StprFrmWrk1Cmd.msd_ValueFaulted3" backStyle="transparent" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="2">
+                <states>
+                    <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="21" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="NOT RUNNING" color="white" backColor="black" backStyle="transparent" alignment="middleLeft" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleLeft" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                    <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                        <caption fontFamily="Arial" fontSize="19" bold="false" italic="false" underline="false" strikethrough="false" caption="RUNNING" color="white" backColor="navy" backStyle="transparent" alignment="middleLeft" wordWrap="true" blink="false"/>
+                        <imageSettings imageName="" alignment="middleLeft" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                    </state>
+                </states>
+                <animations>
+                    <animateVisibility expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].3}" expressionTrueState="visible"/>
+                </animations>
+                <connections>
+                    <connection name="Indicator" expression="{#200.udtSteperStatus.arrRawBufferedInputs[0].3}"/>
+                </connections>
+            </multistateIndicator>
+        </group>
+        <parameters>
+            <parameter name="#100" description="GLOBAL" value="{[Line_6_Packout_PLC]WhirlyBirdCommonSP}"/>
+            <parameter name="#200" description="LOCAL" value="{[Line_6_Packout_PLC]Line_7B_Packout_WhirlyBird}"/>
+        </parameters>
+    </group>
+</gfx>

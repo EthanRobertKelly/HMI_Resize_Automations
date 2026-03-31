@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gfx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gfx-ME16.xsd">
+    <displaySettings displayType="onTop" cannotBeReplaced="false" positionX="0" positionY="0" securityCode="D" backColor="navy" titleBar="false" maximumTagUpdateRate="1" focusHighlightColor="lime" disableFocusHighlight="true" size="specifySizeInPixels" width="797" height="273" displayNumber="0" disableInitialInputFocus="false" startupMacro="" shutdownMacro="" useGradientStyle="false" endColor="teal" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <rectangle name="Polygon1" height="45" width="791" left="6" top="48" visible="true" wallpaper="false" isReferenceObject="false" backStyle="solid" backColor="#A0A0A4" foreColor="black" lineStyle="solid" lineWidth="1" patternStyle="none" patternColor="black" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <text name="Text2" height="48" width="69" left="10" top="114" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="magenta" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="24" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="SPINACH&#xA; FEED"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint1" height="45" width="55" left="120" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP01}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP01}*.1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericDisplay name="NumericDisplay1" height="33" width="86" left="701" top="117" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="5" foreColor="lime" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="1" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rVfdCmdPreScaling}*.01"/>
+        </connections>
+    </numericDisplay>
+    <text name="Text7" height="38" width="57" left="706" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="#40FF10" foreColor="lime" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="VFD&#xA;SPEED"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint9" height="45" width="55" left="180" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP02}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP02}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint17" height="45" width="55" left="235" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP03}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP03}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <line name="Line13" height="234" width="3" left="117" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="118 49 119 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line14" height="438" width="3" left="0" top="0" visible="true" wallpaper="false" isReferenceObject="false" line="1 1 1 436 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <line name="Line16" height="435" width="3" left="797" top="3" visible="true" wallpaper="false" isReferenceObject="false" line="798 4 798 436 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <line name="Line20" height="3" width="792" left="5" top="185" visible="true" wallpaper="false" isReferenceObject="false" line="6 186 795 186 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <line name="Line21" height="3" width="791" left="6" top="96" visible="true" wallpaper="false" isReferenceObject="false" line="7 97 795 97 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <line name="Line22" height="3" width="795" left="2" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="3 49 795 49 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <closeButton name="CloseDisplayButton2" height="42" width="75" left="720" top="3" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="red" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" highlightColor="lime" borderColor="#E0E0E0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" closeValue="0" writeOnClose="false" endColor="white" gradientStop="9" gradientDirection="gradientDirectionVertical" gradientShadingStyle="gradientVerticalFromBottom">
+        <caption fontFamily="Arial" fontSize="20" bold="true" italic="false" underline="false" strikethrough="false" caption="X" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </closeButton>
+    <text name="Text4" height="30" width="322" left="10" top="9" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="#FF6800" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="30" charWidth="11" bold="true" italic="false" underline="false" strikethrough="false" caption="LINE 2 PRODUCT  FEED SPEED"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint4" height="45" width="55" left="290" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP04}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP04}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint6" height="45" width="55" left="346" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP05}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP05}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint8" height="45" width="55" left="402" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP06}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP06}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint12" height="45" width="55" left="460" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP07}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP07}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <line name="Line25" height="231" width="3" left="174" top="51" visible="true" wallpaper="false" isReferenceObject="false" line="175 52 176 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line26" height="231" width="3" left="230" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="231 49 232 278 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line27" height="390" width="3" left="284" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="285 49 286 437 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line28" height="234" width="3" left="342" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="343 49 344 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line29" height="231" width="3" left="402" top="51" visible="true" wallpaper="false" isReferenceObject="false" line="403 52 404 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line30" height="387" width="3" left="458" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="459 49 460 434 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line31" height="231" width="3" left="512" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="513 49 514 278 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line32" height="234" width="3" left="569" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="570 49 571 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line33" height="231" width="3" left="626" top="51" visible="true" wallpaper="false" isReferenceObject="false" line="627 52 628 281 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <line name="Line34" height="231" width="3" left="681" top="48" visible="true" wallpaper="false" isReferenceObject="false" line="682 49 683 278 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint13" height="45" width="55" left="515" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP08}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP08}*.1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint14" height="45" width="55" left="572" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP09}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP09}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint15" height="45" width="55" left="627" top="111" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP10}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevatorPC.udtPrimarySpeedSP.rSpeedSP10}* .1"/>
+        </connections>
+    </numericInputCursorPoint>
+    <text name="Text31" height="19" width="55" left="15" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption=" SETPOINT"/>
+    <text name="Text1" height="19" width="10" left="141" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="1"/>
+    <text name="Text22" height="19" width="10" left="197" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="2"/>
+    <text name="Text23" height="19" width="10" left="255" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="3"/>
+    <text name="Text26" height="19" width="10" left="310" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="4"/>
+    <text name="Text25" height="19" width="10" left="365" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="5"/>
+    <text name="Text24" height="19" width="10" left="422" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="6"/>
+    <text name="Text29" height="19" width="10" left="477" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="7"/>
+    <text name="Text28" height="19" width="10" left="535" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="8"/>
+    <text name="Text30" height="19" width="15" left="644" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="10"/>
+    <text name="Text27" height="19" width="10" left="591" top="60" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="black" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="9"/>
+    <multistateIndicator name="MultistateIndicator1" height="42" width="50" left="125" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 1"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator4" height="42" width="50" left="180" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 2"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator5" height="42" width="50" left="235" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 3"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator6" height="42" width="50" left="290" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 4"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator7" height="42" width="50" left="350" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 5"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator8" height="42" width="50" left="407" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 6"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator9" height="42" width="50" left="462" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 7"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator10" height="42" width="50" left="520" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 8"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator11" height="42" width="50" left="576" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 9"/>
+        </connections>
+    </multistateIndicator>
+    <multistateIndicator name="MultistateIndicator12" height="42" width="50" left="632" top="51" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="raisedInset" borderUsesBackColor="true" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="1" captionOnBorder="false" setLastStateId="4">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="#A0A0A4" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="lime" borderColor="navy" patternColor="white" patternStyle="none" blink="true" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="3" value="3" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rHmiStsSpeedSP} == 10"/>
+        </connections>
+    </multistateIndicator>
+    <line name="Line1" height="3" width="795" left="2" top="0" visible="true" wallpaper="false" isReferenceObject="false" line="3 1 795 1 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <text name="Text5" height="19" width="88" left="475" top="12" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="silver" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="19" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption=" DEFAULT SPEED"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint21" height="45" width="55" left="610" top="3" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="2" decimalPlaces="0" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="15" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rDefaultSpeed}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ShakerFeedElevator.udtPrimarySpeedSP.rDefaultSpeed}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <text name="Text3" height="48" width="81" left="7" top="201" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="magenta" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="24" charWidth="8" bold="true" italic="false" underline="false" strikethrough="false" caption="CILANTRO&#xA;SPEED"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint2" height="45" width="55" left="120" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP01}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP01}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericDisplay name="NumericDisplay2" height="33" width="86" left="699" top="207" visible="true" wallpaper="false" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="5" foreColor="lime" alignment="middleCenter" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="1" numberOfDigits="5" fillLeftWith="none" fontFamily="Arial" fontSize="18" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rVfdCmdPreScaling}*.01"/>
+        </connections>
+    </numericDisplay>
+    <numericInputCursorPoint name="NumericInputCursorPoint3" height="45" width="55" left="177" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP02}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP02}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint5" height="45" width="55" left="232" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP03}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP03}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <line name="Line2" height="3" width="792" left="0" top="271" visible="true" wallpaper="false" isReferenceObject="false" line="1 272 790 272 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <line name="Line3" height="3" width="791" left="1" top="185" visible="true" wallpaper="false" isReferenceObject="false" line="2 186 790 186 " backStyle="solid" lineStyle="solid" lineWidth="3" backColor="teal" foreColor="white"/>
+    <numericInputCursorPoint name="NumericInputCursorPoint7" height="45" width="55" left="290" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP04}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP04}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint10" height="45" width="55" left="345" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP05}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP05}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint11" height="45" width="55" left="402" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP06}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP06}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint16" height="45" width="55" left="457" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP07}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP07}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint18" height="45" width="55" left="512" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP08}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP08}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint19" height="45" width="55" left="570" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP09}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP09}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <numericInputCursorPoint name="NumericInputCursorPoint20" height="45" width="55" left="626" top="198" visible="true" wallpaper="false" isReferenceObject="false" alignment="middleCenter" audio="true" backStyle="transparent" backColor="navy" foreColor="white" blink="false" borderStyle="none" borderUsesBackColor="true" borderWidth="1" description="" highlightColor="lime" borderColor="navy" patternColor="white" patternStyle="none" touch="true" horizontalMargin="0" verticalMargin="0" enterKeyControlDelay="400" enterKeyHandshakeTime="4" enterKeyHoldTime="250" handshakeReset="nonZeroValue" keyNavigation="true" decimalPoint="implicit" digitsAfterDecimalPoint="2" numberOfDigits="4" decimalPlaces="1" fixedPosition="stripped" fillLeftWith="none" numericPopup="keypad" fontFamily="Arial" fontSize="16" bold="true" italic="false" underline="false" strikethrough="false" rampValue="0" useVariableMinMax="false" captionOnPad="" minValue="0" maxValue="100000" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" RequireElectronicSignature="false" AllowBlankComment="false" RequireReAuthentication="false" RequireCounterSignature="false" AuthorizedGroup="" ESDomainNameVisible="false" ESDomainNameType="ESDomainNameConstant" ESDomainName="" VariableDomainName="" ESDomainNameDisable="false">
+        <connections>
+            <connection name="Value" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP10}"/>
+            <connection name="Indicator" expression="{[Line_2_PLC]Line_2_Wash_ToteElevator.udtPrimarySpeedSP.rSpeedSP10}"/>
+        </connections>
+    </numericInputCursorPoint>
+    <multistateIndicator name="MultistateIndicator2" height="160" width="112" left="5" top="103" visible="true" wallpaper="false" isReferenceObject="false" backStyle="transparent" borderStyle="none" borderUsesBackColor="false" borderWidth="1" description="" shape="rectangle" triggerType="value" currentStateId="2" captionOnBorder="false" setLastStateId="3">
+        <states>
+            <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="6" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="0" value="0" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="9" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </state>
+            <state stateId="1" value="1" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="RUNNING" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Indicator Light - Maintenance" alignment="topRight" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="true"/>
+            </state>
+            <state stateId="2" value="2" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="8" bold="false" italic="false" underline="false" strikethrough="false" caption="RUNNING" color="white" backColor="navy" backStyle="transparent" alignment="bottomCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="Indicator Light - Maintenance" alignment="bottomRight" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="true"/>
+            </state>
+        </states>
+        <connections>
+            <connection name="Indicator" expression="{[Line_2_PLC]PB_HmiStartStopCilantro.dInd2}"/>
+        </connections>
+    </multistateIndicator>
+</gfx>

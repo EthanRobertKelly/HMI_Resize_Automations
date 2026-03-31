@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gfx xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Gfx-ME16.xsd">
+    <displaySettings displayType="replace" securityCode="*" backColor="black" maximumTagUpdateRate="1" focusHighlightColor="lime" disableFocusHighlight="false" width="800" height="600" displayNumber="1" disableInitialInputFocus="false" startupMacro="" shutdownMacro="" useGradientStyle="false" endColor="teal" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight"/>
+    <group name="Group8" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group1" visible="true" isReferenceObject="false">
+            <gotoButton name="GotoDisplayButton3" height="498" width="142" left="635" top="99" visible="true" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="white" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout2 Main" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" caption="&#xA;Packout&#xA;Line 2" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <numericDisplay name="NumericDisplay1" height="57" width="66" left="669" top="508" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="6" foreColor="white" alignment="middleRight" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="none" fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_2_SclFd_ShakerFeedElevator.udtSpeedStep.rAutoModeSpeed}"/>
+                </connections>
+            </numericDisplay>
+            <text name="Text1" height="36" width="70" left="657" top="475" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="AUTO TUNE &#xA;SPEED"/>
+            <text name="Text7" height="90" width="72" left="656" top="381" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="/*N:3 {[Line_6_Packout_PLC]Line_2_SclFd_ShakerFeedElevator.udtSpeedStep.cntStopCounter.ACC} NOFILL DP:0*/ &#xA;STOPS&#xA;PER MINUTE&#xA; &#xA;"/>
+            <text name="Text8" height="108" width="66" left="657" top="282" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption="ACCUM STOP&#xA;TIME PER&#xA;MINUTE&#xA;/*N:3 {[Line_6_Packout_PLC]Line_2_SclFd_ShakerFeedElevator.udtSpeedStep.rAccTotalStopTimeSec} NOFILL DP:0*/ SECONDS&#xA; &#xA;"/>
+            <barGraph name="BarGraph3" height="24" width="138" left="637" top="571" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="lime" fillDirection="leftToRight" minValue="0" maxValue="60000" thresholdType="percentage" numberOfThresholds="1">
+                <threshold thresholdIndex="1" thresholdValue="95" fillColor="red" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_2_SclFd_ShakerFeedElevator.udtSpeedStep.tmrSampleRate.ACC}"/>
+                </connections>
+            </barGraph>
+            <line name="Line1" height="2" width="138" left="635" top="281" visible="true" isReferenceObject="false" line="636 282 772 282 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line2" height="2" width="139" left="636" top="466" visible="true" isReferenceObject="false" line="637 467 774 467 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line3" height="2" width="139" left="636" top="384" visible="true" isReferenceObject="false" line="637 385 774 385 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+        </group>
+        <multistateIndicator name="MultistateIndicator1" height="31" width="140" left="636" top="251" visible="true" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="5">
+            <states>
+                <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="STOPPED" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="1" value="1" backColor="lime" borderColor="#004000" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="PRODUCTION" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="2" value="2" backColor="#004000" borderColor="lime" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="sanitation" color="white" backColor="#A0A0A4" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="3" value="3" backColor="yellow" borderColor="#3F3F3F" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="14" bold="false" italic="false" underline="false" strikethrough="false" caption="PAUSED" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="4" value="4" backColor="gray" borderColor="yellow" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+            </states>
+            <connections>
+                <connection name="Indicator" expression="{[Line_6_Packout_PLC]dLine2HmiSts}"/>
+            </connections>
+        </multistateIndicator>
+    </group>
+    <group name="Group9" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group2" visible="true" isReferenceObject="false">
+            <gotoButton name="GotoDisplayButton10" height="498" width="142" left="483" top="99" visible="true" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="white" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout7A Main" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" caption="&#xA;Packout&#xA;Line 7A" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <numericDisplay name="NumericDisplay9" height="57" width="66" left="517" top="508" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="6" foreColor="white" alignment="middleRight" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="none" fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{[Line_7_Packout_PLC]Line_7A_SclFd_ShakerFeedElevator.udtSpeedStep.rAutoModeSpeed}"/>
+                </connections>
+            </numericDisplay>
+            <text name="Text25" height="36" width="70" left="505" top="475" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="AUTO TUNE &#xA;SPEED"/>
+            <text name="Text26" height="90" width="72" left="504" top="381" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="/*N:3 {[Line_7_Packout_PLC]Line_7A_SclFd_ShakerFeedElevator.udtSpeedStep.cntStopCounter.ACC} NOFILL DP:0*/ &#xA;STOPS&#xA;PER MINUTE&#xA; &#xA;"/>
+            <text name="Text27" height="108" width="66" left="505" top="282" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption="ACCUM STOP&#xA;TIME PER&#xA;MINUTE&#xA;/*N:3 {[Line_7_Packout_PLC]Line_7A_SclFd_ShakerFeedElevator.udtSpeedStep.rAccTotalStopTimeSec} NOFILL DP:0*/ SECONDS&#xA; &#xA;"/>
+            <barGraph name="BarGraph5" height="24" width="138" left="485" top="571" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="lime" fillDirection="leftToRight" minValue="0" maxValue="60000" thresholdType="percentage" numberOfThresholds="1">
+                <threshold thresholdIndex="1" thresholdValue="95" fillColor="red" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Line_7_Packout_PLC]Line_7A_SclFd_ShakerFeedElevator.udtSpeedStep.tmrSampleRate.ACC}"/>
+                </connections>
+            </barGraph>
+            <line name="Line31" height="2" width="138" left="483" top="281" visible="true" isReferenceObject="false" line="484 282 620 282 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line32" height="2" width="139" left="484" top="466" visible="true" isReferenceObject="false" line="485 467 622 467 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line33" height="2" width="139" left="484" top="384" visible="true" isReferenceObject="false" line="485 385 622 385 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+        </group>
+        <multistateIndicator name="MultistateIndicator3" height="31" width="140" left="484" top="251" visible="true" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="5">
+            <states>
+                <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="STOPPED" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="1" value="1" backColor="lime" borderColor="#004000" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="PRODUCTION" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="2" value="2" backColor="#004000" borderColor="lime" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="sanitation" color="white" backColor="#A0A0A4" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="3" value="3" backColor="yellow" borderColor="#3F3F3F" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="14" bold="false" italic="false" underline="false" strikethrough="false" caption="PAUSED" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="4" value="4" backColor="gray" borderColor="yellow" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+            </states>
+            <connections>
+                <connection name="Indicator" expression="{[Line_7_Packout_PLC]Line_7A_rHmiStatus}"/>
+            </connections>
+        </multistateIndicator>
+    </group>
+    <group name="Group10" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group3" visible="true" isReferenceObject="false">
+            <gotoButton name="GotoDisplayButton9" height="498" width="142" left="330" top="99" visible="true" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="white" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout7B Main" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" caption="&#xA;Packout&#xA;Line 7B" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <numericDisplay name="NumericDisplay8" height="57" width="66" left="364" top="508" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="6" foreColor="white" alignment="middleRight" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="none" fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{[Line_7_Packout_PLC]Line_7B_SclFd_ShakerFeedElevator.udtSpeedStep.rAutoModeSpeed}"/>
+                </connections>
+            </numericDisplay>
+            <text name="Text19" height="36" width="70" left="352" top="475" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="AUTO TUNE &#xA;SPEED"/>
+            <text name="Text23" height="90" width="72" left="351" top="381" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="/*N:3 {[Line_7_Packout_PLC]Line_7B_SclFd_ShakerFeedElevator.udtSpeedStep.cntStopCounter.ACC} NOFILL DP:0*/ &#xA;STOPS&#xA;PER MINUTE&#xA; &#xA;"/>
+            <text name="Text24" height="108" width="66" left="352" top="282" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption="ACCUM STOP&#xA;TIME PER&#xA;MINUTE&#xA;/*N:3 {[Line_7_Packout_PLC]Line_7B_SclFd_ShakerFeedElevator.udtSpeedStep.rAccTotalStopTimeSec} NOFILL DP:0*/ SECONDS&#xA; &#xA;"/>
+            <barGraph name="BarGraph4" height="24" width="138" left="332" top="571" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="lime" fillDirection="leftToRight" minValue="0" maxValue="60000" thresholdType="percentage" numberOfThresholds="1">
+                <threshold thresholdIndex="1" thresholdValue="95" fillColor="red" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Line_7_Packout_PLC]Line_7B_SclFd_ShakerFeedElevator.udtSpeedStep.tmrSampleRate.ACC}"/>
+                </connections>
+            </barGraph>
+            <line name="Line28" height="2" width="138" left="330" top="281" visible="true" isReferenceObject="false" line="331 282 467 282 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line29" height="2" width="139" left="331" top="466" visible="true" isReferenceObject="false" line="332 467 469 467 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line30" height="2" width="139" left="331" top="384" visible="true" isReferenceObject="false" line="332 385 469 385 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+        </group>
+        <multistateIndicator name="MultistateIndicator4" height="31" width="140" left="331" top="251" visible="true" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="5">
+            <states>
+                <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="STOPPED" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="1" value="1" backColor="lime" borderColor="#004000" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="PRODUCTION" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="2" value="2" backColor="#004000" borderColor="lime" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="sanitation" color="white" backColor="#A0A0A4" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="3" value="3" backColor="yellow" borderColor="#3F3F3F" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="14" bold="false" italic="false" underline="false" strikethrough="false" caption="PAUSED" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="4" value="4" backColor="gray" borderColor="yellow" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+            </states>
+            <connections>
+                <connection name="Indicator" expression="{[Line_7_Packout_PLC]Line_7B_rHmiStatus}"/>
+            </connections>
+        </multistateIndicator>
+    </group>
+    <group name="Group11" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group4" visible="true" isReferenceObject="false">
+            <gotoButton name="GotoDisplayButton2" height="498" width="142" left="174" top="99" visible="true" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="white" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout6A Main" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" caption="&#xA;Packout&#xA;Line 6A" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <text name="Text2" height="36" width="70" left="198" top="476" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="AUTO TUNE &#xA;SPEED"/>
+            <numericDisplay name="NumericDisplay2" height="55" width="68" left="209" top="514" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="6" foreColor="white" alignment="middleRight" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="none" fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_6A_RampingAlgorithmStructure.udtSpeedStep.rAutoModeSpeed}"/>
+                </connections>
+            </numericDisplay>
+            <text name="Text4" height="72" width="72" left="199" top="380" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="/*N:2 {[Line_6_Packout_PLC]Line_6A_RampingAlgorithmStructure.udtSpeedStep.cntStopCounter.ACC} NOFILL DP:0*/ &#xA;STOPS &#xA;PER MINUTE&#xA;"/>
+            <text name="Text20" height="108" width="66" left="194" top="285" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption="ACCUM STOP&#xA;TIME PER&#xA;MINUTE&#xA;/*N:2 {[Line_6_Packout_PLC]Line_6A_RampingAlgorithmStructure.udtSpeedStep.rAccTotalStopTimeSec} NOFILL DP:0*/ SECONDS&#xA; &#xA;"/>
+            <barGraph name="BarGraph1" height="24" width="138" left="176" top="571" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="lime" fillDirection="leftToRight" minValue="0" maxValue="60000" thresholdType="percentage" numberOfThresholds="1">
+                <threshold thresholdIndex="1" thresholdValue="95" fillColor="red" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_6A_RampingAlgorithmStructure.udtSpeedStep.tmrSampleRate.ACC}"/>
+                </connections>
+            </barGraph>
+            <line name="Line22" height="2" width="139" left="175" top="283" visible="true" isReferenceObject="false" line="176 284 313 284 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line23" height="2" width="138" left="174" top="384" visible="true" isReferenceObject="false" line="175 385 311 385 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line24" height="2" width="139" left="175" top="468" visible="true" isReferenceObject="false" line="176 469 313 469 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+        </group>
+        <multistateIndicator name="MultistateIndicator5" height="31" width="140" left="175" top="251" visible="true" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="5">
+            <states>
+                <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="STOPPED" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="1" value="1" backColor="lime" borderColor="#004000" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="PRODUCTION" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="2" value="2" backColor="#004000" borderColor="lime" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="sanitation" color="white" backColor="#A0A0A4" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="3" value="3" backColor="yellow" borderColor="#3F3F3F" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="14" bold="false" italic="false" underline="false" strikethrough="false" caption="PAUSED" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="4" value="4" backColor="gray" borderColor="yellow" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+            </states>
+            <connections>
+                <connection name="Indicator" expression="{[Line_6_Packout_PLC]dLine6BHmiSts}"/>
+            </connections>
+        </multistateIndicator>
+    </group>
+    <group name="Group12" visible="true" wallpaper="false" isReferenceObject="false">
+        <group name="Group5" visible="true" isReferenceObject="false">
+            <gotoButton name="GotoDisplayButton1" height="498" width="142" left="22" top="99" visible="true" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="white" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="Packout6B Main" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <caption fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" caption="&#xA;Packout&#xA;Line 6B" color="white" backColor="navy" backStyle="transparent" alignment="topCenter" wordWrap="true" blink="false"/>
+                <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+            </gotoButton>
+            <line name="Line7" height="2" width="139" left="23" top="468" visible="true" isReferenceObject="false" line="24 469 161 469 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <text name="Text3" height="36" width="70" left="44" top="471" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="AUTO TUNE &#xA;SPEED"/>
+            <numericDisplay name="NumericDisplay3" height="55" width="86" left="33" top="508" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="true" borderWidth="6" foreColor="white" alignment="middleRight" blink="false" patternColor="white" patternStyle="none" description="" decimalPlaces="0" numberOfDigits="2" fillLeftWith="none" fontFamily="Arial" fontSize="27" bold="true" italic="false" underline="false" strikethrough="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_6B_RampingAlgorithmStructure.udtSpeedStep.rAutoModeSpeed}"/>
+                </connections>
+            </numericDisplay>
+            <text name="Text5" height="90" width="72" left="41" top="383" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="6" bold="true" italic="false" underline="false" strikethrough="false" caption="/*N:2 {[Line_6_Packout_PLC]Line_6B_RampingAlgorithmStructure.udtSpeedStep.cntStopCounter.ACC} NOFILL DP:0*/ &#xA;STOPS &#xA;PER MINUTE&#xA; &#xA;"/>
+            <text name="Text6" height="108" width="69" left="39" top="285" visible="true" isReferenceObject="false" backStyle="transparent" backColor="white" foreColor="white" wordWrap="true" sizeToFit="true" alignment="middleCenter" fontFamily="Arial" charHeight="18" charWidth="5" bold="true" italic="false" underline="false" strikethrough="false" caption="ACCUM STOP &#xA;TIME PER&#xA; MINUTE&#xA; /*N:2 {[Line_6_Packout_PLC]Line_6B_RampingAlgorithmStructure.udtSpeedStep.rAccTotalStopTimeSec} NOFILL DP:0*/ SECONDS&#xA; &#xA;"/>
+            <barGraph name="BarGraph2" height="24" width="138" left="24" top="572" visible="true" isReferenceObject="false" backColor="navy" backStyle="transparent" borderColor="navy" borderStyle="none" borderUsesBackColor="false" borderWidth="2" description="" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight" fillStyle="solid" fillEndColor="white" fillGradientStop="50" fillGradientDirection="gradientDirectionHorizontal" fillGradientShadingStyle="gradientHorizontalFromRight" thresh1EndColor="white" thresh1GradientStop="50" thresh1GradientDirection="gradientDirectionHorizontal" thresh1GradientShadingStyle="gradientHorizontalFromRight" thresh2EndColor="white" thresh2GradientStop="50" thresh2GradientDirection="gradientDirectionHorizontal" thresh2GradientShadingStyle="gradientHorizontalFromRight" fillColor="lime" fillDirection="leftToRight" minValue="0" maxValue="60000" thresholdType="percentage" numberOfThresholds="1">
+                <threshold thresholdIndex="1" thresholdValue="95" fillColor="red" blink="false"/>
+                <connections>
+                    <connection name="Value" expression="{[Line_6_Packout_PLC]Line_6B_RampingAlgorithmStructure.udtSpeedStep.tmrSampleRate.ACC}"/>
+                </connections>
+            </barGraph>
+            <line name="Line8" height="2" width="139" left="23" top="384" visible="true" isReferenceObject="false" line="24 385 161 385 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+            <line name="Line9" height="2" width="139" left="23" top="281" visible="true" isReferenceObject="false" line="24 282 161 282 " backStyle="solid" lineStyle="solid" lineWidth="2" backColor="teal" foreColor="white"/>
+        </group>
+        <multistateIndicator name="MultistateIndicator6" height="31" width="140" left="23" top="251" visible="true" isReferenceObject="false" backStyle="solid" borderStyle="raisedInset" borderUsesBackColor="false" borderWidth="2" description="" shape="rectangle" triggerType="value" currentStateId="0" captionOnBorder="false" setLastStateId="5">
+            <states>
+                <state stateId="Error" backColor="navy" borderColor="navy" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="Error" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="0" value="0" backColor="red" borderColor="maroon" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="STOPPED" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="1" value="1" backColor="lime" borderColor="#004000" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="PRODUCTION" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="2" value="2" backColor="#004000" borderColor="lime" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="15" bold="false" italic="false" underline="false" strikethrough="false" caption="sanitation" color="white" backColor="#A0A0A4" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="3" value="3" backColor="yellow" borderColor="#3F3F3F" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="14" bold="false" italic="false" underline="false" strikethrough="false" caption="PAUSED" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="true"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+                <state stateId="4" value="4" backColor="gray" borderColor="yellow" patternColor="white" patternStyle="none" blink="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+                    <caption fontFamily="Arial" fontSize="16" bold="false" italic="false" underline="false" strikethrough="false" caption="" color="black" backColor="white" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+                    <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+                </state>
+            </states>
+            <connections>
+                <connection name="Indicator" expression="{[Line_6_Packout_PLC]dLine6AHmiSts}"/>
+            </connections>
+        </multistateIndicator>
+    </group>
+    <gotoButton name="GotoDisplayButton19" height="60" width="142" left="635" top="4" visible="true" wallpaper="false" isReferenceObject="false" audio="true" backColor="black" backStyle="solid" borderStyle="line" borderUsesBackColor="false" borderWidth="1" description="" highlightColor="lime" borderColor="#B0B0B0" patternColor="white" patternStyle="none" horizontalMargin="0" verticalMargin="0" shape="rectangle" touch="true" blink="false" displayPosition="false" displayLeftPosition="0" displayTopPosition="0" UseVariableDisplay="false" UseVariableDisplayPosition="false" display="PrcsScreenSelect" parameterFile="" parameterList="" parameterType="parameterFile" captionOnBorder="false" endColor="white" gradientStop="50" gradientDirection="gradientDirectionHorizontal" gradientShadingStyle="gradientHorizontalFromRight">
+        <caption fontFamily="Arial" fontSize="13" bold="false" italic="false" underline="false" strikethrough="false" caption="HOME" color="white" backColor="navy" backStyle="transparent" alignment="middleCenter" wordWrap="true" blink="false"/>
+        <imageSettings imageName="" alignment="middleCenter" backStyle="transparent" color="white" backColor="navy" scaled="false" blink="false"/>
+    </gotoButton>
+</gfx>
